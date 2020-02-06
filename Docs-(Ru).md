@@ -18,11 +18,11 @@
 1. Логотип. По клику на него редирект на страницу _/index_.
 2. Поиск - инпут с автодополнением
 3. Меню
-   * All coins(страница _/index_)
+   * All coins (страница _/index_)
 
    У аутентифицированного пользователя в меню добавляются страницы:
-   * Portfolio(private-страница _/app_)
-   * Portfolio(private-страница _/transactions_)
+   * Portfolio (private-страница _/app_)
+   * Transactions (private-страница _/transactions_)
 
 4. Sign In / Sign Up - для не аутентифицированного пользователя. У аутентифицированного пользователя там отображается его email и дропдаун с ссылками на Settings и Log out.
 
