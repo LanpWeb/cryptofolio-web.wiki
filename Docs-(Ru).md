@@ -59,9 +59,13 @@
 
 ## Public страницы
 
-#### _/sign-in_ - вход по email & password (для MVP)
+#### _/sign-in_ - вход по email & password
 
-#### _/sign-up_ - регистрация(email & password)
+Отдельная страница с двумя полями (email и password), кнопкой "Sign in", и ссылкой на регистрацию _/sign-up_ (на случай если у юзера ещё нет аккаунта).
+
+#### _/sign-up_ - регистрация
+
+Отдельная страница с тремя полями (email, password, confirm password), кнопкой "Sign up", и ссылкой на страницу _/sign-in_(на случай если у юзера уже есть аккаунт).
 
 ## Private страницы
 
